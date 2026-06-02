@@ -1,0 +1,23 @@
+{
+  "Portfolio": {
+    "title": "Your Name",
+    "role": "Senior Frontend Engineer",
+    "tagline": "I build accessible, pixel-perfect digital experiences for the web.",
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects",
+    "aboutP1": "Back in 2012, I decided to try editing custom themes and tumbled headfirst into programming.",
+    "aboutP2": "My focus is building accessible, inclusive products and experiences.",
+    "viewResume": "View Full Résumé",
+    "viewArchive": "View Full Project Archive",
+    "footerCredit": "Built with Next.js and Tailwind CSS. Inspired by Brittany Chiang.",
+    "exp1Role": "Senior Frontend Engineer",
+    "exp1Desc": "Lead development and architecture of technical solutions.",
+    "exp2Role": "Frontend Engineer",
+    "exp2Desc": "Designed and built interactive web experiences.",
+    "proj1Title": "Spotify Profile Analyzer",
+    "proj1Desc": "A web app for visualizing Spotify data.",
+    "proj2Title": "Minimalist VS Code Theme",
+    "proj2Desc": "A deep blue workspace theme customized for minimal distractions."
+  }
+}
