@@ -1,0 +1,23 @@
+{
+  "Portfolio": {
+    "title": "Votre Nom",
+    "role": "Ingénieur Frontend Senior",
+    "tagline": "Je conçois des expériences numériques accessibles et soignées pour le web.",
+    "about": "À propos",
+    "experience": "Expérience",
+    "projects": "Projets",
+    "aboutP1": "En 2012, j'ai commencé à modifier des thèmes personnalisés et je me suis passionné pour le web design.",
+    "aboutP2": "Mon objectif principal est de concevoir des produits et des expériences numériques accessibles.",
+    "viewResume": "Voir le CV Complet",
+    "viewArchive": "Voir l'Archive des Projets",
+    "footerCredit": "Conçu avec Next.js et Tailwind CSS. Inspiré par Brittany Chiang.",
+    "exp1Role": "Ingénieur Frontend Senior",
+    "exp1Desc": "Diriger le développement et l'architecture de solutions techniques.",
+    "exp2Role": "Ingénieur Frontend",
+    "exp2Desc": "Conception et création d'expériences web interactives.",
+    "proj1Title": "Analyseur de Profil Spotify",
+    "proj1Desc": "Une application web pour visualiser les données Spotify.",
+    "proj2Title": "Thème VS Code Minimaliste",
+    "proj2Desc": "Un thème bleu profond configuré pour minimiser les distractions visuelles."
+  }
+}
