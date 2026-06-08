@@ -1,23 +1,40 @@
 {
   "Portfolio": {
-    "title": "Your Name",
-    "role": "Senior Frontend Engineer",
-    "tagline": "I build accessible, pixel-perfect digital experiences for the web.",
+    "title": "Kasongo Mavetya Emmanuel",
+    "role": "Full-Stack & Mobile Product Engineer",
+    "tagline": "I build complete, end-to-end client systems—from containerized Python AI backends and enterprise C# web portals to high-performance mobile apps live on the App Store.",
     "about": "About",
-     "experience": "Experience",
-     "projects": "Projects",
-     "aboutP1": "Back in 2012, I decided to try editing custom Tumblr themes and tumbled headfirst into the world of web design and programming. Today, I build software for agencies, start-ups, and established enterprises.",
-     "aboutP2": "My focus is building accessible, inclusive products and experiences. I enjoy bridging the gap between design and engineering—integrating clean aesthetics with robust technical foundations.",
-     "viewResume": "View Full Résumé",
-     "viewArchive": "View Full Project Archive",
-     "footerCredit": "Built with Next.js and Tailwind CSS. Inspired by Brittany Chiang.",
-     "exp1Role": "Senior Frontend Engineer",
-     "exp1Desc": "Lead development and architecture of technical solutions. Deliver production-ready code for a diverse array of client projects.",
-     "exp2Role": "Frontend Engineer",
-     "exp2Desc": "Designed and built interactive web experiences. Worked closely with clients to scale platforms and optimize for performance.",
-     "proj1Title": "Spotify Profile Analyzer",
-     "proj1Desc": "A web app for visualizing personalized Spotify data. View top tracks, artists, and audio features compiled in reactive graphs.",
-     "proj2Title": "Minimalist VS Code Theme",
-     "proj2Desc": "A deep blue workspace theme customized for minimal distractions. Optimized for accessibility and clean color-coded syntax."
+    "experience": "Experience",
+    "projects": "Projects",
+    "aboutP1": "My passion lies in bridging the gap between user experience and deep systems engineering. Throughout my career, I've managed the entire product lifecycle—from designing clean, interactive mobile layouts to optimizing local machine learning pipelines (OCR, vector search) and configuring secure virtual private servers.",
+    "aboutP2": "Whether I am developing a C# web portal, deploying Python-based semantic search engines behind Docker and Caddy, or writing offline-first local databases in Flutter, I focus on building accessible, high-performance applications that deliver real business impact.",
+    "viewResume": "View Full Résumé",
+    "viewArchive": "View Full Project Archive",
+    "footerCredit": "Built with Next.js, Tailwind CSS, and next-themes. Hosted on a VPS behind Caddy. Design inspired by Brittany Chiang.",
+    
+    "exp1Role": "Mobile & Full-Stack Engineer",
+    "exp1Company": "YAPP Sailing Course",
+    "exp1Desc": "Designed and developed an enterprise Course Builder web portal using Vue.js and C# (.NET) to support rapid educational course configuration. Engineered a gamified learning module with the Flame engine and implemented a 'Premium Knowledge Check' module featuring randomized questions and dynamic interactive score feedback.",
+    
+    "exp2Role": "Mobile App Developer",
+    "exp2Company": "50naire HIGH SCHOOL",
+    "exp2Desc": "Engineered an offline-first parent tracking application integrated with background RFID scanning hardware. Implemented background worker tasks and structured Firebase Cloud Messaging (FCM) to trigger instant push notifications for arrival and departure events, improving parent engagement.",
+    
+    "exp3Role": "Mobile & Web Developer",
+    "exp3Company": "Scientific Research and Expertise Center",
+    "exp3Desc": "Developed the responsive lending application web portal for Ikiota-Hub using Flutter Web, optimizing state management with Bloc. Led junior engineering teams, established strict pull request guidelines, and served as a technical panel evaluator for concluding projects.",
+    
+    "exp4Role": "Mobile Developer",
+    "exp4Company": "Techy Ahead",
+    "exp4Desc": "Built and maintained two consumer Android application utilities. Engineered a secure financial remittance module, built real-time secure chat rooms, and established standard linting and clean architecture guidelines across the mobile development team.",
+
+    "proj1Title": "Notebook Transcriber AI",
+    "proj1Desc": "A complete document automation system. Engineered a Python backend utilizing PyTorch, NLTK, and local BGE sentence embedding models to handle OCR, semantic chunking, and vector search. Deployed behind a Caddy reverse proxy on a virtual private server, and launched native clients on both major app stores with Google AdMob monetization.",
+
+    "proj2Title": "Daily Habits Routine Tracker",
+    "proj2Desc": "An offline-first productivity tracker. Developed a robust, conflict-free local database synchronization architecture (Hive and Shared Preferences) to merge offline user states with cloud storage securely. Configured background OS workers to run recurring local push notification reminders.",
+
+    "proj3Title": "Yapp Sailing Course",
+    "proj3Desc": "Interactive gamified mobile training application live on both major app stores. Integrated an open-source OpenAI GPT conversational chat layer, resolved critical media playback synchronization bottlenecks, and optimized client-side state across learning course trees."
   }
 }
