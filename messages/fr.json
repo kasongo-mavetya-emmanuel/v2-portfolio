@@ -1,23 +1,40 @@
 {
   "Portfolio": {
-    "title": "Votre Nom",
-    "role": "Ingénieur Frontend Senior",
-    "tagline": "Je conçois des expériences numériques accessibles et soignées pour le web.",
+    "title": "Kasongo Mavetya Emmanuel",
+    "role": "Ingénieur Produit Full-Stack & Mobile",
+    "tagline": "Je conçois des systèmes clients complets — des backends d'IA Python conteneurisés aux applications mobiles haute performance publiées sur l'App Store.",
     "about": "À propos",
     "experience": "Expérience",
     "projects": "Projets",
-    "aboutP1": "En 2012, j'ai commencé à modifier des thèmes personnalisés et je me suis passionné pour le web design.",
-    "aboutP2": "Mon objectif principal est de concevoir des produits et des expériences numériques accessibles.",
+    "aboutP1": "Ma passion consiste à combler le fossé entre l'expérience utilisateur et l'ingénierie système. Tout au long de ma carrière, j'ai géré l'intégralité du cycle de vie des produits — de la conception d'interfaces mobiles interactives à l'optimisation de pipelines d'apprentissage automatique locaux (OCR, recherche vectorielle).",
+    "aboutP2": "Qu'il s'agisse de développer un portail web en C#, de déployer des moteurs de recherche sémantique Python derrière Docker et Caddy, ou de concevoir des bases de données locales avec Flutter, je me concentre sur la création d'applications accessibles et performantes.",
     "viewResume": "Voir le CV Complet",
     "viewArchive": "Voir l'Archive des Projets",
-    "footerCredit": "Conçu avec Next.js et Tailwind CSS. Inspiré par Brittany Chiang.",
-    "exp1Role": "Ingénieur Frontend Senior",
-    "exp1Desc": "Diriger le développement et l'architecture de solutions techniques.",
-    "exp2Role": "Ingénieur Frontend",
-    "exp2Desc": "Conception et création d'expériences web interactives.",
-    "proj1Title": "Analyseur de Profil Spotify",
-    "proj1Desc": "Une application web pour visualiser les données Spotify.",
-    "proj2Title": "Thème VS Code Minimaliste",
-    "proj2Desc": "Un thème bleu profond configuré pour minimiser les distractions visuelles."
+    "footerCredit": "Développé avec Next.js, Tailwind CSS et next-themes. Hébergé sur VPS derrière Caddy. Design inspiré par Brittany Chiang.",
+    
+    "exp1Role": "Ingénieur Mobile & Full-Stack",
+    "exp1Company": "YAPP Sailing Course",
+    "exp1Desc": "Conception et développement d'un portail web d'administration (Course Builder) avec Vue.js et C# (.NET). Intégration d'un module d'apprentissage ludique basé sur le moteur de jeu Flame et d'un système de quiz interactif 'Premium Knowledge Check' avec tirage aléatoire et validation d'état en temps réel.",
+    
+    "exp2Role": "Développeur d'Applications Mobiles",
+    "exp2Company": "50naire HIGH SCHOOL",
+    "exp2Desc": "Développement d'une application de suivi déconnectée (offline-first) pour les parents, intégrée à des scanners RFID physiques. Configuration de tâches d'arrière-plan et intégration de Firebase Cloud Messaging (FCM) pour l'envoi instantané de notifications de sécurité.",
+    
+    "exp3Role": "Développeur Mobile & Web",
+    "exp3Company": "Scientific Research and Expertise Center",
+    "exp3Desc": "Développement du portail web adaptatif de demande de prêt pour Ikiota-Hub avec Flutter Web et gestion d'état Bloc. Direction d'équipes de développeurs juniors et participation en tant que jury d'évaluation technique pour les projets de fin de cycle.",
+    
+    "exp4Role": "Développeur Mobile",
+    "exp4Company": "Techy Ahead",
+    "exp4Desc": "Développement et maintenance de deux applications Android de services financiers. Intégration d'un module de transfert de fonds sécurisé, de messageries en temps réel et mise en place de règles de clean architecture au sein de l'équipe mobile.",
+
+    "proj1Title": "Notebook Transcriber AI",
+    "proj1Desc": "Système d'automatisation de documents complet. Développement d'un backend Python (PyTorch, NLTK, modèles d'embeddings locaux BGE) pour l'OCR et la recherche sémantique vectorielle. Déploiement conteneurisé Docker/Caddy sur VPS et monétisation avec l'intégration de Google AdMob.",
+
+    "proj2Title": "Daily Habits Routine Tracker",
+    "proj2Desc": "Application de productivité locale (offline-first). Conception d'un protocole de synchronisation sans conflit (Hive) pour fusionner l'état local avec le cloud de manière sécurisée. Configuration de rappels par notifications locales planifiées en arrière-plan.",
+
+    "proj3Title": "Yapp Sailing Course",
+    "proj3Desc": "Application mobile d'apprentissage maritime disponible sur iOS et Android. Intégration d'un assistant conversationnel OpenAI GPT, correction de bugs de synchronisation vidéo et optimisation de l'état de l'application."
   }
 }
