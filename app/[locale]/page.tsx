@@ -288,7 +288,7 @@ export default function Home({ params }: { params: Promise<{ locale: string }> }
 
               <div className="mt-12">
                 <a 
-                  href="/resume.pdf.pdf" 
+                  href="/kasmaelResume.pdf" 
                   target="_blank" 
                   rel="noreferrer"
                   className="inline-flex items-center font-semibold text-slate-950 dark:text-slate-200 hover:text-teal-600 dark:hover:text-teal-300 transition-colors duration-200 group text-sm md:text-base"
